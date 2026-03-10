@@ -1,0 +1,26 @@
+Package: ABCM
+Type: Package
+Title: Adaptive Block Covariance Model via MCMC
+Version: 0.2.0
+Authors@R: person("Author", "Name", email = "author@example.com", role = c("aut", "cre"))
+Description: Bayesian estimation of block-structured covariance matrices using 
+    Sequentially Allocated Merge-Split (SAMS) sampling and Gibbs updates.
+    Supports both Mixture of Finite Mixtures (MFM) and Dirichlet Process 
+    Mixture (DPM) priors on the block structure. The core MCMC loop and all
+    inner computational functions are implemented in C++ via RcppArmadillo
+    for maximum performance.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    Rcpp (>= 1.0.0),
+    Matrix
+LinkingTo: 
+    Rcpp,
+    RcppArmadillo
+Suggests: 
+    testthat (>= 3.0.0),
+    CholWishart,
+    MASS
+Config/testthat/edition: 3
